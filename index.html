@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tatay ron tv · betta fish farm</title>
+  <meta name="description" content="Tatay Ron TV Betta Fish Farm — online betta fish store.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/fishes/1.svg">
+  <link rel="preload" as="image" href="images/plants/6.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <nav class="nav__center" aria-label="Main">
+        <ul class="nav__links">
+          <li><a href="#top">Home</a></li>
+          <li><a href="#catalog" class="nav__betta">Betta Fish</a></li>
+          <li><a href="#location">Location</a></li>
+          <li><a href="#shipment">shipment</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero matching reference layout -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <img class="hero__plant" src="images/plants/6.svg" alt="" aria-hidden="true">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1 id="hero-title">TATAY RON TV</h1>
+          <p class="hero__sub">BETTA FISH FARM</p>
+          <p class="lead">The Philippines’ first and largest betta fish farm, inspired by Thailand’s renowned breeding farms.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--hero" href="#catalog">Shop now</a>
+          </div>
+        </div>
+
+        <div class="hero__stage" aria-label="Featured betta showcase">
+          <img class="hero__fish" src="images/fishes/1.svg" alt="Featured betta fish" data-cycle-fish fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Betta Fish -->
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="catalog__head">
+          <div>
+            <h2 id="catalog-title">Our Betta Fish</h2>
+            <p class="catalog__count" aria-live="polite" data-filter-note>9 fish available</p>
+          </div>
+          <div class="filter" role="group" aria-label="Filter by tail type or grade">
+            <button type="button" class="filter__btn" aria-pressed="true" data-filter="all">All</button>
+            <button type="button" class="filter__btn" aria-pressed="false" data-filter="show-grade">Show Grade</button>
+            <button type="button" class="filter__btn" aria-pressed="false" data-filter="halfmoon">Halfmoon</button>
+            <button type="button" class="filter__btn" aria-pressed="false" data-filter="plakat">Plakat</button>
+            <button type="button" class="filter__btn" aria-pressed="false" data-filter="crowntail">Crowntail</button>
+            <button type="button" class="filter__btn" aria-pressed="false" data-filter="dumbo">Dumbo</button>
+          </div>
+        </div>
+
+        <ul class="grid">
+          <li class="card" data-form="halfmoon" data-grade="show-grade" data-name="Blue halfmoon" data-price="₱1,500" data-img="assets/fish/hero-halfmoon.png" data-size="2.5 in" data-color="Royal blue / crimson" data-tail="180° Halfmoon" style="view-transition-name: f1">
+            <button type="button" class="card__media" data-quick aria-label="Inspect Blue halfmoon">
+              <img src="assets/fish/hero-halfmoon.png" width="1248" height="832" alt="Blue halfmoon betta" loading="lazy">
+            </button>
+            <div class="card__body">
+              <div class="card__info">
+                <span class="card__tag">Halfmoon <b class="card__badge">Show Grade</b></span>
+                <div class="card__title-row"><h3>Blue halfmoon</h3><span class="card__price">₱1,500</span></div>
+                <dl class="card__specs">
+                  <div><dt>Size</dt><dd>2.5 in</dd></div>
+                  <div><dt>Color</dt><dd>Royal blue / crimson</dd></div>
+                </dl>
+              </div>
+              <a class="btn btn--sm btn--dark" href="#checkout" data-order="Blue halfmoon">Contact</a>
+            </div>
+          </li>
+
+          <li class="card" data-form="halfmoon" data-grade="show-grade" data-name="Crimson halfmoon" data-price="₱1,600" data-img="assets/fish/halfmoon-red.png" data-size="2.6 in" data-color="Deep crimson red" data-tail="180° Halfmoon" style="view-transition-name: f2">
+            <button type="button" class="card__media" data-quick aria-label="Inspect Crimson halfmoon">
+              <img src="assets/fish/halfmoon-red.png" width="1248" height="832" alt="Crimson halfmoon betta" loading="lazy">
+            </button>
+            <div class="card__body">
+              <div class="card__info">
+                <span class="card__tag">Halfmoon <b class="card__badge">Show Grade</b></span>
+                <div class="card__title-row"><h3>Crimson halfmoon</h3><span class="card__price">₱1,600</span></div>
+                <dl class="card__specs">
+                  <div><dt>Size</dt><dd>2.6 in</dd></div>
+                  <div><dt>Color</dt><dd>Deep crimson red</dd></div>
+                </dl>
+              </div>
+              <a class="btn btn--sm btn--dark" href="#checkout" data-order="Crimson halfmoon">Contact</a>
+            </div>
+          </li>
+
+          <li class="card" data-form="plakat" data-grade="show-grade" data-name="Black samurai" data-price="₱1,800" data-img="assets/fish/black-samurai.png" data-size="2.2 in" data-color="Jet black / silver" data-tail="Halfmoon Plakat" style="view-transition-name: f3">
+            <button type="button" class="card__media" data-quick aria-label="Inspect Black samurai">
+              <img src="assets/fish/black-samurai.png" width="1248" height="832" alt="Black samurai betta" loading="lazy">
+            </button>
+            <div class="card__body">
+              <div class="card__info">
+                <span class="card__tag">Plakat <b class="card__badge">Show Grade</b></span>
+                <div class="card__title-row"><h3>Black samurai</h3><span class="card__price">₱1,800</span></div>
+                <dl class="card__specs">
+                  <div><dt>Size</dt><dd>2.2 in</dd></div>
+                  <div><dt>Color</dt><dd>Jet black / silver</dd></div>
+                </dl>
+              </div>
+              <a class="btn btn--sm btn--dark" href="#checkout" data-order="Black samurai">Contact</a>
+            </div>
+          </li>
+
+          <li class="card" data-form="crowntail" data-grade="standard" data-name="Turquoise crowntail" data-price="₱750" data-img="assets/fish/crowntail.png" data-size="2.4 in" data-color="Black / turquoise" data-tail="Crowntail" style="view-transition-name: f4">
+            <button type="button" class="card__media" data-quick aria-label="Inspect Turquoise crowntail">
+              <img src="assets/fish/crowntail.png" width="1248" height="832" alt="Turquoise crowntail betta" loading="lazy">
+            </button>
+            <div class="card__body">
+              <div class="card__info">
+                <span class="card__tag">Crowntail</span>
+                <div class="card__title-row"><h3>Turquoise crowntail</h3><span class="card__price">₱750</span></div>
+                <dl class="card__specs">
+                  <div><dt>Size</dt><dd>2.4 in</dd></div>
+                  <div><dt>Color</dt><dd>Black / turquoise</dd></div>
+                </dl>
+              </div>
+              <a class="btn btn--sm btn--dark" href="#checkout" data-order="Turquoise crowntail">Contact</a>
+            </div>
+          </li>
+
+          <li class="card" data-form="halfmoon" data-grade="standard" data-name="Nemo galaxy" data-price="₱850" data-img="assets/fish/nemo.png" data-size="2.3 in" data-color="Orange / red / blue" data-tail="Halfmoon" style="view-transition-name: f5">
+            <button type="button" class="card__media" data-quick aria-label="Inspect Nemo galaxy">
+              <img src="assets/fish/nemo.png" width="1248" height="832" alt="Nemo galaxy betta" loading="lazy">
+            </button>
+            <div class="card__body">
+              <div class="card__info">
+                <span class="card__tag">Halfmoon</span>
+                <div class="card__title-row"><h3>Nemo galaxy</h3><span class="card__price">₱850</span></div>
+                <dl class="card__specs">
+                  <div><dt>Size</dt><dd>2.3 in</dd></div>
+                  <div><dt>Color</dt><dd>Orange / red / blue</dd></div>
+                </dl>
+              </div>
+              <a class="btn btn--sm btn--dark" href="#checkout" data-order="Nemo galaxy">Contact</a>
+            </div>
+          </li>
+
+          <li class="card" data-form="plakat" data-grade="show-grade" data-name="Koi galaxy plakat" data-price="₱1,400" data-img="assets/fish/plakat.png" data-size="2.1 in" data-color="Pearl / koi / galaxy" data-tail="Halfmoon Plakat" style="view-transition-name: f6">
+            <button type="button" class="card__media" data-quick aria-label="Inspect Koi galaxy plakat">
+              <img src="assets/fish/plakat.png" width="1248" height="832" alt="Koi galaxy plakat betta" loading="lazy">
+            </button>
+            <div class="card__body">
+              <div class="card__info">
+                <span class="card__tag">Plakat <b class="card__badge">Show Grade</b></span>
+                <div class="card__title-row"><h3>Koi galaxy plakat</h3><span class="card__price">₱1,400</span></div>
+                <dl class="card__specs">
+                  <div><dt>Size</dt><dd>2.1 in</dd></div>
+                  <div><dt>Color</dt><dd>Pearl / koi / galaxy</dd></div>
+                </dl>
+              </div>
+              <a class="btn btn--sm btn--dark" href="#checkout" data-order="Koi galaxy plakat">Contact</a>
+            </div>
+          </li>
+
+          <li class="card" data-form="dumbo" data-grade="standard" data-name="Platinum dumbo" data-price="₱950" data-img="assets/fish/dumbo.png" data-size="2.4 in" data-color="Platinum white" data-tail="Dumbo Halfmoon" style="view-transition-name: f7">
+            <button type="button" class="card__media" data-quick aria-label="Inspect Platinum dumbo">
+              <img src="assets/fish/dumbo.png" width="1248" height="832" alt="Platinum dumbo betta" loading="lazy">
+            </button>
+            <div class="card__body">
+              <div class="card__info">
+                <span class="card__tag">Dumbo</span>
+                <div class="card__title-row"><h3>Platinum dumbo</h3><span class="card__price">₱950</span></div>
+                <dl class="card__specs">
+                  <div><dt>Size</dt><dd>2.4 in</dd></div>
+                  <div><dt>Color</dt><dd>Platinum white</dd></div>
+                </dl>
+              </div>
+              <a class="btn btn--sm btn--dark" href="#checkout" data-order="Platinum dumbo">Contact</a>
+            </div>
+          </li>
+
+          <li class="card" data-form="halfmoon" data-grade="standard" data-name="Mustard gas" data-price="₱700" data-img="assets/fish/mustard-gas.png" data-size="2.5 in" data-color="Steel blue / mustard" data-tail="Halfmoon" style="view-transition-name: f8">
+            <button type="button" class="card__media" data-quick aria-label="Inspect Mustard gas">
+              <img src="assets/fish/mustard-gas.png" width="1248" height="832" alt="Mustard gas betta" loading="lazy">
+            </button>
+            <div class="card__body">
+              <div class="card__info">
+                <span class="card__tag">Halfmoon</span>
+                <div class="card__title-row"><h3>Mustard gas</h3><span class="card__price">₱700</span></div>
+                <dl class="card__specs">
+                  <div><dt>Size</dt><dd>2.5 in</dd></div>
+                  <div><dt>Color</dt><dd>Steel blue / mustard</dd></div>
+                </dl>
+              </div>
+              <a class="btn btn--sm btn--dark" href="#checkout" data-order="Mustard gas">Contact</a>
+            </div>
+          </li>
+
+          <li class="card" data-form="plakat" data-grade="show-grade" data-name="Copper avatar" data-price="₱1,900" data-img="assets/fish/avatar-copper.png" data-size="2.2 in" data-color="Metallic copper gold" data-tail="Halfmoon Plakat" style="view-transition-name: f9">
+            <button type="button" class="card__media" data-quick aria-label="Inspect Copper avatar">
+              <img src="assets/fish/avatar-copper.png" width="1248" height="832" alt="Copper avatar betta" loading="lazy">
+            </button>
+            <div class="card__body">
+              <div class="card__info">
+                <span class="card__tag">Plakat <b class="card__badge">Show Grade</b></span>
+                <div class="card__title-row"><h3>Copper avatar</h3><span class="card__price">₱1,900</span></div>
+                <dl class="card__specs">
+                  <div><dt>Size</dt><dd>2.2 in</dd></div>
+                  <div><dt>Color</dt><dd>Metallic copper gold</dd></div>
+                </dl>
+              </div>
+              <a class="btn btn--sm btn--dark" href="#checkout" data-order="Copper avatar">Contact</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Location & Shipment -->
+    <section class="info-band" aria-label="Location and shipment">
+      <div class="container info-band__grid">
+        <div class="info-block" id="location">
+          <h2>Location</h2>
+          <p class="lead">Farm pickup available in <span class="fill" data-fill="town">town to be added</span>.</p>
+          <p class="info-meta"><span class="fill" data-fill="facebook">Facebook link to be added</span></p>
+        </div>
+        <div class="info-block" id="shipment">
+          <h2>Shipment</h2>
+          <p class="lead">Insulated live-fish packing for nationwide delivery.</p>
+          <p class="info-meta">Confirm schedule via WhatsApp or Viber.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="checkout" id="checkout" aria-labelledby="checkout-title">
+      <div class="container checkout__grid">
+        <div class="checkout__info">
+          <h2 id="checkout-title">Contacts</h2>
+          <p class="lead">Reach Tatay Ron on WhatsApp or Viber for price confirmation, pickup, or shipping.</p>
+          <dl class="contact-list">
+            <div><dt>WhatsApp</dt><dd>xxxx</dd></div>
+            <div><dt>Viber</dt><dd>xxxx</dd></div>
+          </dl>
+        </div>
+
+        <form class="form" data-endpoint="" novalidate>
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-contact">WhatsApp or Viber</label>
+            <input id="f-contact" name="contact" type="text" autocomplete="tel" placeholder="xxxx" required>
+          </div>
+          <div class="field">
+            <label for="f-fish">Selected fish</label>
+            <input id="f-fish" name="fish" type="text" placeholder="Pick a fish above or type its name">
+          </div>
+          <div class="field">
+            <label for="f-note">Message</label>
+            <textarea id="f-note" name="note" rows="2"></textarea>
+          </div>
+          <div class="form__foot">
+            <button class="btn btn--primary" type="submit">Send message</button>
+            <p class="form__help" id="form-help" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Quick View Dialog -->
+  <dialog class="modal" id="quick-modal" aria-labelledby="qm-title">
+    <div class="modal__box">
+      <button type="button" class="modal__close" data-close aria-label="Close">Close</button>
+      <img class="modal__img" src="" width="1248" height="832" alt="" id="qm-img">
+      <div class="modal__foot">
+        <div>
+          <span class="card__tag" id="qm-cat"></span>
+          <div class="card__title-row"><h3 id="qm-title"></h3><span class="card__price" id="qm-price"></span></div>
+          <dl class="card__specs modal__specs" id="qm-specs"></dl>
+        </div>
+        <a class="btn btn--primary" href="#checkout" id="qm-order">Contact</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
